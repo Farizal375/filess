@@ -1,0 +1,11 @@
+indikator,TP,TN,FP,FN
+punya kata mencurigakan,0.4243,0.0198,0.1812,0.0157
+pakai HTTPS,0.0,0.0,0.0,0.0
+TLD berisiko,0.0267,0.0,0.0,0.0
+URL shortener,0.0445,0.0657,0.0469,0.0501
+host berupa IP,0.0448,0.0001,0.0,0.0
+ada '@' di URL,0.0188,0.0007,0.0021,0.0007
+>= 2 subdomain,0.1844,0.0393,0.1023,0.0568
+path/query panjang (>40),0.4768,0.2408,0.1834,0.1294
+banyak tanda hubung (>=3),0.0811,0.1829,0.0299,0.0329
+banyak digit (>=10),0.3535,0.0912,0.0832,0.0419

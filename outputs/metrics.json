@@ -1,0 +1,25 @@
+{
+  "best_model": "RandomForest",
+  "results": {
+    "LogisticRegression": {
+      "precision": 0.850612629594722,
+      "recall": 0.40263216596029444,
+      "f1": 0.546555639666919
+    },
+    "RandomForest": {
+      "precision": 0.8702627939142462,
+      "recall": 0.7017622128039259,
+      "f1": 0.7769819708570017
+    }
+  },
+  "confusion_matrix": [
+    [
+      15048,
+      469
+    ],
+    [
+      1337,
+      3146
+    ]
+  ]
+}

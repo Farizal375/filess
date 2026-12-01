@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Model hasil training terlalu besar untuk GitHub (>100 MB).
+# Jalankan `python train.py --data dataset/dataset.csv` untuk membuatnya ulang.
+outputs/model.joblib
+
+# File sementara Streamlit
+.streamlit/

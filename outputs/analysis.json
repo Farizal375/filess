@@ -1,0 +1,576 @@
+{
+  "main_metrics": {
+    "model": "RandomForestClassifier",
+    "threshold": 0.5,
+    "n_test": 20000,
+    "n_actual_phishing": 4483,
+    "n_actual_safe": 15517,
+    "precision": 0.8702627939142462,
+    "recall": 0.7017622128039259,
+    "f1": 0.7769819708570017,
+    "accuracy": 0.9097,
+    "specificity": 0.9697750853902172,
+    "balanced_accuracy": 0.8357686490970715,
+    "mcc": 0.7277479904263121,
+    "roc_auc": 0.944390968316344,
+    "pr_auc": 0.8801871060102834,
+    "false_positive_rate": 0.03022491460978282,
+    "false_negative_rate": 0.2982377871960741,
+    "confusion_matrix": [
+      [
+        15048,
+        469
+      ],
+      [
+        1337,
+        3146
+      ]
+    ],
+    "counts": {
+      "tp": 3146,
+      "tn": 15048,
+      "fp": 469,
+      "fn": 1337
+    },
+    "tie_cases": {
+      "n_prob_exactly_0_5": 24,
+      "n_tie_safe": 11,
+      "n_tie_phishing": 13,
+      "app_rule_ge_0_5": {
+        "tn": 15037,
+        "fp": 480,
+        "fn": 1324,
+        "tp": 3159
+      }
+    }
+  },
+  "best_f1_threshold": {
+    "threshold": 0.4,
+    "precision": 0.8084453880632224,
+    "recall": 0.7644434530448361,
+    "f1": 0.7858289383168998,
+    "accuracy": 0.9066,
+    "tp": 3427.0,
+    "tn": 14705.0,
+    "fp": 812.0,
+    "fn": 1056.0
+  },
+  "threshold_for_recall_90": {
+    "threshold": 0.15,
+    "precision": 0.5769068095305231,
+    "recall": 0.9127816194512604,
+    "f1": 0.7069799585348998,
+    "accuracy": 0.8304,
+    "tp": 4092.0,
+    "tn": 12516.0,
+    "fp": 3001.0,
+    "fn": 391.0
+  },
+  "length_stats": {
+    "count": {
+      "FN": 1337.0,
+      "FP": 469.0,
+      "TN": 15048.0,
+      "TP": 3146.0
+    },
+    "mean": {
+      "FN": 40.08,
+      "FP": 43.16,
+      "TN": 45.73,
+      "TP": 83.69
+    },
+    "50%": {
+      "FN": 36.0,
+      "FP": 32.0,
+      "TN": 40.0,
+      "TP": 59.0
+    },
+    "75%": {
+      "FN": 48.0,
+      "FP": 50.0,
+      "TN": 56.0,
+      "TP": 100.0
+    },
+    "max": {
+      "FN": 247.0,
+      "FP": 348.0,
+      "TN": 406.0,
+      "TP": 1383.0
+    }
+  },
+  "fp_vs_tn_top_features": [
+    {
+      "feature": "suspicious_word_count",
+      "smd": 0.5495790687452763
+    },
+    {
+      "feature": "num_hyphens",
+      "smd": -0.5050333874489872
+    },
+    {
+      "feature": "host_entropy",
+      "smd": 0.3981971221288411
+    },
+    {
+      "feature": "num_dots",
+      "smd": 0.3929666313963222
+    },
+    {
+      "feature": "path_length",
+      "smd": -0.344320349257716
+    },
+    {
+      "feature": "host_length",
+      "smd": 0.3347261957188167
+    }
+  ],
+  "fn_vs_tp_top_features": [
+    {
+      "feature": "suspicious_word_count",
+      "smd": -0.9421588318207085
+    },
+    {
+      "feature": "digit_ratio",
+      "smd": -0.8155741195893055
+    },
+    {
+      "feature": "entropy",
+      "smd": -0.7252310503761096
+    },
+    {
+      "feature": "url_length",
+      "smd": -0.7200788202542704
+    },
+    {
+      "feature": "num_digits",
+      "smd": -0.7103341076696192
+    },
+    {
+      "feature": "num_special",
+      "smd": -0.6539400464827632
+    }
+  ],
+  "fp_suspicious_words": {
+    "free": 41,
+    "bank": 26,
+    "account": 8,
+    "ebay": 7,
+    "login": 3,
+    "update": 3,
+    "confirm": 1
+  },
+  "fn_suspicious_words": {
+    "login": 6,
+    "update": 3,
+    "bank": 3,
+    "paypal": 3,
+    "free": 2,
+    "ebay": 2,
+    "secure": 1,
+    "account": 1
+  },
+  "fp_top_tlds": {
+    ".com": 309,
+    ".org": 40,
+    ".net": 32,
+    ".edu": 18,
+    ".uk": 18,
+    ".ca": 11,
+    ".au": 7,
+    ".info": 5
+  },
+  "fn_top_tlds": {
+    ".com": 625,
+    ".net": 71,
+    ".br": 62,
+    ".ru": 52,
+    ".org": 49,
+    ".info": 34,
+    ".pl": 26,
+    ".au": 25
+  },
+  "fp_top_hosts": {
+    "myspace.com": 3,
+    "9rank.com": 3,
+    "facebook.com": 3,
+    "twitter.com": 2,
+    "mylife.com": 2,
+    "www.thefreecountry.com": 2,
+    "groups.google.com": 2,
+    "ckuik.com": 2
+  },
+  "fn_top_hosts": {
+    "veganvet.net": 4,
+    "twitter.com": 3,
+    "home.comcast.net": 3,
+    "www.terminaldemanizales.com": 3,
+    "oocities.org": 2,
+    "eap-tracker.egenerator.se": 2,
+    "yug-tur.ru": 2,
+    "birthstory.com": 2
+  },
+  "fp_examples": [
+    {
+      "url": "wiserearth.org/resource/view/37f0020466a20c80488dbdff96eaee8e",
+      "prob_phishing": 0.98
+    },
+    {
+      "url": "suite101.com/baseball",
+      "prob_phishing": 0.96
+    },
+    {
+      "url": "twitcam.livestream.com/7cjlo",
+      "prob_phishing": 0.935
+    },
+    {
+      "url": "server9.myebiz.com/ublogin/ubuilder.jsp",
+      "prob_phishing": 0.93
+    },
+    {
+      "url": "elliekemper.2p.net/",
+      "prob_phishing": 0.9263636363636363
+    },
+    {
+      "url": "articles.moneycentral.msn.com/Banking/BetterBanking/DeclineMyDebitCardPlease.aspx",
+      "prob_phishing": 0.92
+    },
+    {
+      "url": "therealtechn9ne.ning.com/video",
+      "prob_phishing": 0.92
+    },
+    {
+      "url": "mail.wlio.com/webmail/Login.aspx?NoLogin=true",
+      "prob_phishing": 0.905
+    },
+    {
+      "url": "twitter.com/firmendb",
+      "prob_phishing": 0.905
+    },
+    {
+      "url": "china923fm.com/directions",
+      "prob_phishing": 0.905
+    }
+  ],
+  "fn_examples": [
+    {
+      "url": "milliner.ca/lpaeibpto",
+      "prob_phishing": 0.0
+    },
+    {
+      "url": "zenergytrainingforlife.com/",
+      "prob_phishing": 0.0
+    },
+    {
+      "url": "tlvegan.com/",
+      "prob_phishing": 0.0
+    },
+    {
+      "url": "bestairlinepricetags.com/",
+      "prob_phishing": 0.0
+    },
+    {
+      "url": "webprovinet.ekiwi.es/",
+      "prob_phishing": 0.0
+    },
+    {
+      "url": "dailypoliticsnews.com/",
+      "prob_phishing": 0.0
+    },
+    {
+      "url": "nomoredeadbatteries.org/",
+      "prob_phishing": 0.0
+    },
+    {
+      "url": "pandasmedia.info/",
+      "prob_phishing": 0.0
+    },
+    {
+      "url": "alraysa.com/",
+      "prob_phishing": 0.0
+    },
+    {
+      "url": "defenceiq.us/",
+      "prob_phishing": 0.0
+    }
+  ],
+  "patterns": {
+    "TP": {
+      "punya kata mencurigakan": 0.4243,
+      "pakai HTTPS": 0.0,
+      "TLD berisiko": 0.0267,
+      "URL shortener": 0.0445,
+      "host berupa IP": 0.0448,
+      "ada '@' di URL": 0.0188,
+      ">= 2 subdomain": 0.1844,
+      "path/query panjang (>40)": 0.4768,
+      "banyak tanda hubung (>=3)": 0.0811,
+      "banyak digit (>=10)": 0.3535
+    },
+    "TN": {
+      "punya kata mencurigakan": 0.0198,
+      "pakai HTTPS": 0.0,
+      "TLD berisiko": 0.0,
+      "URL shortener": 0.0657,
+      "host berupa IP": 0.0001,
+      "ada '@' di URL": 0.0007,
+      ">= 2 subdomain": 0.0393,
+      "path/query panjang (>40)": 0.2408,
+      "banyak tanda hubung (>=3)": 0.1829,
+      "banyak digit (>=10)": 0.0912
+    },
+    "FP": {
+      "punya kata mencurigakan": 0.1812,
+      "pakai HTTPS": 0.0,
+      "TLD berisiko": 0.0,
+      "URL shortener": 0.0469,
+      "host berupa IP": 0.0,
+      "ada '@' di URL": 0.0021,
+      ">= 2 subdomain": 0.1023,
+      "path/query panjang (>40)": 0.1834,
+      "banyak tanda hubung (>=3)": 0.0299,
+      "banyak digit (>=10)": 0.0832
+    },
+    "FN": {
+      "punya kata mencurigakan": 0.0157,
+      "pakai HTTPS": 0.0,
+      "TLD berisiko": 0.0,
+      "URL shortener": 0.0501,
+      "host berupa IP": 0.0,
+      "ada '@' di URL": 0.0007,
+      ">= 2 subdomain": 0.0568,
+      "path/query panjang (>40)": 0.1294,
+      "banyak tanda hubung (>=3)": 0.0329,
+      "banyak digit (>=10)": 0.0419
+    }
+  },
+  "feature_importance": {
+    "entropy": 0.11199315597800474,
+    "host_entropy": 0.10167287387597092,
+    "suspicious_word_count": 0.09806393038195757,
+    "path_length": 0.09593570501205567,
+    "url_length": 0.08611013507256814,
+    "num_digits": 0.07603364321510679,
+    "num_special": 0.0705517453769652,
+    "num_dots": 0.07041446372637834,
+    "host_length": 0.06892612438559201,
+    "digit_ratio": 0.058079574765032074,
+    "num_hyphens": 0.0408501644586149,
+    "query_length": 0.0280998750110166,
+    "num_subdomains": 0.027017297499914307,
+    "num_underscores": 0.019195945786888994,
+    "num_params": 0.011310408076484599,
+    "has_ip": 0.010589563166172706,
+    "risky_tld": 0.010583198784348298,
+    "is_shortener": 0.00638783572465341,
+    "has_at": 0.003657093126511208,
+    "double_slash_in_path": 0.002890814485615742,
+    "has_port": 0.0016335416861053857,
+    "has_https": 2.9104040423061416e-06
+  },
+  "tie_cases": {
+    "n_prob_exactly_0_5": 24,
+    "n_tie_safe": 11,
+    "n_tie_phishing": 13,
+    "app_rule_ge_0_5": {
+      "tn": 15037,
+      "fp": 480,
+      "fn": 1324,
+      "tp": 3159
+    }
+  },
+  "host_overlap": {
+    "seen_host": {
+      "n": 10926,
+      "n_phishing": 1536,
+      "precision": 0.8910751932536893,
+      "recall": 0.8255208333333334,
+      "f1": 0.8570462994254816,
+      "fp": 155,
+      "fn": 268,
+      "tp": 1268,
+      "tn": 9235
+    },
+    "unseen_host": {
+      "n": 9074,
+      "n_phishing": 2947,
+      "precision": 0.8567518248175182,
+      "recall": 0.6372582287071599,
+      "f1": 0.7308814944541739,
+      "fp": 314,
+      "fn": 1069,
+      "tp": 1878,
+      "tn": 5813
+    }
+  },
+  "scheme_perturbation": {
+    "n_https_in_training_sample": 1,
+    "n_training_sample": 100000,
+    "precision": 0.5939980638915779,
+    "recall": 0.6843631496765559,
+    "f1": 0.6359867330016584,
+    "fp": 2097,
+    "fn": 1415,
+    "tp": 3068,
+    "tn": 13420,
+    "mean_prob_delta": 0.10533806346686103,
+    "flip_safe_to_phishing": 2174,
+    "flip_phishing_to_safe": 624
+  },
+  "popular_sites": {
+    "n_tested": 30,
+    "n_flagged_phishing": 30,
+    "flagged_ratio": 1.0,
+    "results": [
+      {
+        "url": "https://github.com",
+        "prob_phishing": 0.8908333333333333,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://openai.com",
+        "prob_phishing": 0.8745833333333334,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.instagram.com",
+        "prob_phishing": 0.87,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://stackoverflow.com",
+        "prob_phishing": 0.8633333333333333,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.netflix.com",
+        "prob_phishing": 0.856875,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.nytimes.com",
+        "prob_phishing": 0.846875,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.linkedin.com",
+        "prob_phishing": 0.8466666666666666,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.dropbox.com",
+        "prob_phishing": 0.838125,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://twitter.com",
+        "prob_phishing": 0.8340348399246704,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.apple.com",
+        "prob_phishing": 0.8329861111111111,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.python.org",
+        "prob_phishing": 0.831875,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.youtube.com",
+        "prob_phishing": 0.831875,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.facebook.com",
+        "prob_phishing": 0.8279166666666665,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.microsoft.com",
+        "prob_phishing": 0.82,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.cloudflare.com",
+        "prob_phishing": 0.82,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.mozilla.org",
+        "prob_phishing": 0.816875,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.reddit.com",
+        "prob_phishing": 0.816875,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.google.com",
+        "prob_phishing": 0.8129861111111112,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.wikipedia.org",
+        "prob_phishing": 0.81,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.kaggle.com",
+        "prob_phishing": 0.809375,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://edition.cnn.com",
+        "prob_phishing": 0.808125,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.amazon.com",
+        "prob_phishing": 0.8029861111111112,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.who.int",
+        "prob_phishing": 0.795436507936508,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.bbc.com",
+        "prob_phishing": 0.7930555555555557,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.gov.uk",
+        "prob_phishing": 0.7880555555555557,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.un.org",
+        "prob_phishing": 0.7880555555555557,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.nasa.gov",
+        "prob_phishing": 0.7852083333333334,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.imdb.com",
+        "prob_phishing": 0.7752083333333334,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.bankofamerica.com",
+        "prob_phishing": 0.745,
+        "prediksi": "PHISHING"
+      },
+      {
+        "url": "https://www.paypal.com",
+        "prob_phishing": 0.54,
+        "prediksi": "PHISHING"
+      }
+    ]
+  }
+}
